@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Color Picker &amp; 5-Blade Swatch Fan — Pigmentfan</title>
+  <meta name="description" content="Free browser-side color picker and 5-blade swatch fan deck. Convert HEX, RGB, HSL, OKLCH, and CMYK, check WCAG 2.1 contrast, and export CSS, Tailwind, SVG, or PNG." />
+  <meta name="google-site-verification" content="tOJptyvaE9GlFDanRX7YAf15_Y9Ti-y9KfUM5iKymT0" />
+  <link rel="canonical" href="https://pigmentfan.vercel.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Pigmentfan" />
+  <meta property="og:title" content="Color Picker &amp; 5-Blade Swatch Fan — Pigmentfan" />
+  <meta property="og:description" content="Free browser-side color picker and 5-blade swatch fan deck. Convert HEX, RGB, HSL, OKLCH, and CMYK, check WCAG 2.1 contrast, and export CSS, Tailwind, SVG, or PNG." />
+  <meta property="og:url" content="https://pigmentfan.vercel.app/" />
+  <meta property="og:image" content="https://pigmentfan.vercel.app/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Color Picker &amp; 5-Blade Swatch Fan — Pigmentfan" />
+  <meta name="twitter:description" content="Free browser-side color picker and 5-blade swatch fan deck. Convert HEX, RGB, HSL, OKLCH, and CMYK, check WCAG 2.1 contrast, and export CSS, Tailwind, SVG, or PNG." />
+  <meta name="twitter:image" content="https://pigmentfan.vercel.app/og.jpg" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#171717" />
+  <link rel="preload" href="/fonts/syne-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Pigmentfan","url":"https://pigmentfan.vercel.app/","description":"Free browser-side color picker and 5-blade swatch fan deck. Convert HEX, RGB, HSL, OKLCH, and CMYK, check WCAG 2.1 contrast, and export CSS, Tailwind, SVG, or PNG."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Color Picker & 5-Blade Swatch Fan","url":"https://pigmentfan.vercel.app/","applicationCategory":"DesignApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free browser-side color picker and 5-blade swatch fan deck. Convert HEX, RGB, HSL, OKLCH, and CMYK, check WCAG 2.1 contrast, and export CSS, Tailwind, SVG, or PNG."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pigmentfan.vercel.app/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I lock a color while rolling new harmonies?","acceptedAnswer":{"@type":"Answer","text":"Click Lock on any blade in the 5-blade swatch fan, then click Roll palette or press Spacebar. Locked blades stay pinned in place while unlocked blades regenerate harmoniously around your locked hue."}},{"@type":"Question","name":"Does Pigmentfan upload my palettes or images to a server?","acceptedAnswer":{"@type":"Answer","text":"No. All color conversions, WCAG 2.1 contrast calculations, image quantization, and PNG or SVG exports run 100% locally in your browser with zero server uploads and zero account required."}},{"@type":"Question","name":"How do I share an exact 5-color palette with a teammate?","acceptedAnswer":{"@type":"Answer","text":"Click Share palette to encode all five HEX codes and the active harmony mode into a compact #s= URL hash. Anyone opening that link loads the exact same 5-blade fan immediately."}},{"@type":"Question","name":"Why does Pigmentfan use a neutral gallery-limestone background?","acceptedAnswer":{"@type":"Answer","text":"Colored interface chrome shifts human color perception through simultaneous contrast. Keeping the studio frame strictly achromatic (#EFECE6 and #FFFFFF) lets you judge your pigments accurately."}}]}</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
+  <rect width="64" height="64" rx="14" fill="#EFECE6"/>
+  <rect x="8" y="28" width="44" height="22" rx="6" fill="#264653" transform="rotate(-24 18 46)"/>
+  <rect x="10" y="28" width="44" height="22" rx="6" fill="#2A9D8F" transform="rotate(-10 18 46)"/>
+  <rect x="12" y="28" width="44" height="22" rx="6" fill="#E9C46A" transform="rotate(4 18 46)"/>
+  <rect x="12" y="30" width="44" height="22" rx="6" fill="#E76F51" transform="rotate(18 18 46)"/>
+  <circle cx="19" cy="45" r="7" fill="#9E6B24" stroke="#171717" stroke-width="2"/>
+  <circle cx="19" cy="45" r="2.5" fill="#EFECE6"/>
+</svg><span>Pigmentfan</span></a>
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary" data-open="false"><a class="nav-link" href="/" aria-current="page">Picker</a><a class="nav-link" href="/color-palette-generator">Palette</a><a class="nav-link" href="/image-color-picker">Image</a><a class="nav-link" href="/color-contrast-checker">Contrast</a><a class="nav-link" href="/color-wheel">Wheel</a><a class="nav-link" href="/gradient-generator">Gradient</a></nav>
+  </div>
+</header>
+<main id="main-content" class="site-main">
+  <div class="wrap">
+    <div class="hero-head">
+      <h1>Color Picker &amp; 5-Blade Swatch Fan</h1>
+      <p class="hero-sub">Pick exact HEX, RGB, HSL, OKLCH, and CMYK pigments, lock harmonious blades, and export CSS, Tailwind, SVG, or PNG — 100% in your browser.</p>
+    </div>
+
+    <div id="notice-bar" class="notice-bar" role="status" aria-live="polite" hidden></div>
+
+    <div id="studio-root" class="studio-grid" data-page-mode="picker" data-default-harmony="analogous" data-default-format="HEX" data-default-colors="#264653,#2A9D8F,#E9C46A,#F4A261,#E76F51">
+      <div class="studio-left">
+        <div class="panel">
+          <div class="action-row">
+            <button id="btn-roll" class="btn btn-primary" type="button">Roll palette</button>
+            <button id="btn-copy-css" class="btn" type="button">Copy CSS</button>
+            <button id="btn-download-png" class="btn" type="button">Download PNG</button>
+            <button id="btn-share" class="btn" type="button">Share palette</button>
+          </div>
+          <div id="harmony-row" class="chip-row" aria-label="Harmony mode"></div>
+
+          <div class="picker-stage">
+            <div id="sl-canvas-wrap" class="sl-canvas-wrap" role="slider" tabindex="0" aria-label="Saturation and brightness picker" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+              <canvas id="sl-canvas" class="sl-canvas" width="380" height="196"></canvas>
+              <span id="picker-reticle" class="picker-reticle"></span>
+            </div>
+            <div id="hue-rail-wrap" class="hue-rail-wrap" role="slider" tabindex="0" aria-label="Hue spectrum rail" aria-valuemin="0" aria-valuemax="359" aria-valuenow="180">
+              <canvas id="hue-canvas" class="hue-canvas" width="380" height="36"></canvas>
+              <span id="hue-thumb" class="hue-thumb"></span>
+            </div>
+          </div>
+
+          <div id="format-row" class="chip-row" aria-label="Specimen format"></div>
+
+          <div class="specimen-input-row">
+            <span id="swatch-dot-preview" class="swatch-dot-preview" aria-hidden="true"></span>
+            <label class="sr-only" for="specimen-input">Active swatch color value</label>
+            <input id="specimen-input" class="specimen-input" type="text" autocomplete="off" spellcheck="false" />
+          </div>
+
+          <div id="readout-grid" class="readout-grid" aria-live="polite"></div>
+        </div>
+        
+      </div>
+
+      <div class="studio-right">
+        <section class="fan-deck-shell" aria-label="5-Blade Riveted Swatch Fan Deck">
+          <div class="fan-deck-bar">
+            <div class="fan-rivet-brand">
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+  <circle cx="12" cy="12" r="10" fill="#9E6B24" stroke="#6E4812" stroke-width="2"/>
+  <circle cx="12" cy="12" r="3.5" fill="#EFECE6"/>
+</svg>
+              <div>
+                <h2 class="panel-title">5-Blade Swatch Fan Deck</h2>
+                <div id="fan-mode-label" class="panel-meta">Analogous · 5 blades</div>
+              </div>
+            </div>
+            <div class="panel-meta">Press Space to roll unlocked</div>
+          </div>
+          <div id="fan-deck-grid" class="fan-deck-grid"></div>
+        </section>
+
+        <section class="panel" aria-label="Live WCAG 2.1 Contrast Strip">
+          <div class="panel-head">
+            <h2 class="panel-title">Live WCAG 2.1 Contrast</h2>
+            <span class="panel-meta"><span id="contrast-fg-label">FG</span> on <span id="contrast-bg-label">BG</span></span>
+          </div>
+          <div class="contrast-strip">
+            <div id="contrast-preview" class="contrast-preview">
+              <p class="contrast-sample-lg">Aa Studio Specimen</p>
+              <p class="contrast-sample-sm">Normal 16px body copy legibility check against surface.</p>
+            </div>
+            <button id="btn-swap-contrast" class="btn" type="button">Swap FG / BG</button>
+          </div>
+          <div class="contrast-metrics">
+            <span id="contrast-ratio" class="ratio-pill">12.00:1</span>
+            <div id="contrast-badges" class="chip-row"></div>
+          </div>
+        </section>
+
+        <section class="panel" aria-label="Export and Save Swatch Deck">
+          <div class="panel-head">
+            <h2 class="panel-title">Export &amp; Local Swatch Tray</h2>
+            <span class="panel-meta">100% browser-side · zero uploads</span>
+          </div>
+          <div class="action-row">
+            <button id="btn-copy-tailwind" class="btn" type="button">Copy Tailwind</button>
+            <button id="btn-download-svg" class="btn" type="button">Download SVG</button>
+            <button id="btn-save" class="btn btn-brass" type="button">Save palette</button>
+          </div>
+          <div id="tray-list" class="tray-list" aria-live="polite"></div>
+        </section>
+      </div>
+    </div>
+
+    <section class="read-section">
+      <h2>How Pigmentfan picks and converts web &amp; print colors</h2>
+      <p>Pigmentfan is a zero-upload browser color studio that pairs a custom 2D saturation-brightness canvas and hue rail with a 5-blade riveted swatch fan deck. Every adjustment computes exact HEX, RGB, HSL, CSS Color 4 OKLCH, CMYK, and WCAG 2.1 relative luminance contrast ratios locally on your device, with one-click CSS, Tailwind v4, SVG, and 1200×630 PNG specimen exports.</p>
+      <div class="table-wrap">
+        <table class="ref-table">
+          <thead><tr><th>Format</th><th>Example</th><th>Primary Use Case</th><th>Precision</th></tr></thead>
+          <tbody><tr><td>HEX</td><td><code>#2A9D8F</code></td><td>CSS stylesheets, Figma, design tokens</td><td>8-bit per sRGB channel</td></tr><tr><td>RGB</td><td><code>rgb(42, 157, 143)</code></td><td>Canvas, WebGL, digital screens</td><td>0–255 integer channels</td></tr><tr><td>HSL</td><td><code>hsl(173, 58%, 39%)</code></td><td>Human-readable hue & lightness tuning</td><td>360° hue, % sat/light</td></tr><tr><td>OKLCH</td><td><code>oklch(63.5% 0.111 180)</code></td><td>Perceptually uniform CSS Color 4 ramps</td><td>Uniform lightness & chroma</td></tr><tr><td>CMYK</td><td><code>cmyk(73%, 0%, 9%, 38%)</code></td><td>Print proofs and brand guidelines</td><td>0–100% ink separation</td></tr></tbody>
+        </table>
+      </div>
+      <h3>Frequently asked questions</h3>
+      <div class="faq-list"><article class="faq-item"><h3>How do I lock a color while rolling new harmonies?</h3><p>Click Lock on any blade in the 5-blade swatch fan, then click Roll palette or press Spacebar. Locked blades stay pinned in place while unlocked blades regenerate harmoniously around your locked hue.</p></article><article class="faq-item"><h3>Does Pigmentfan upload my palettes or images to a server?</h3><p>No. All color conversions, WCAG 2.1 contrast calculations, image quantization, and PNG or SVG exports run 100% locally in your browser with zero server uploads and zero account required.</p></article><article class="faq-item"><h3>How do I share an exact 5-color palette with a teammate?</h3><p>Click Share palette to encode all five HEX codes and the active harmony mode into a compact #s= URL hash. Anyone opening that link loads the exact same 5-blade fan immediately.</p></article><article class="faq-item"><h3>Why does Pigmentfan use a neutral gallery-limestone background?</h3><p>Colored interface chrome shifts human color perception through simultaneous contrast. Keeping the studio frame strictly achromatic (#EFECE6 and #FFFFFF) lets you judge your pigments accurately.</p></article></div>
+      <h3>Explore related color tools</h3>
+      <div class="related-row"><a class="btn" href="/color-palette-generator">Color Palette Generator</a><a class="btn" href="/image-color-picker">Image Color Picker</a><a class="btn" href="/color-contrast-checker">WCAG Contrast Checker</a><a class="btn" href="/shades-and-tints">Shades &amp; Tints Ramp</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><strong>Pigmentfan</strong> — 100% browser-side color studio. Zero uploads, zero sign-up.</div>
+    <nav class="footer-links" aria-label="Footer"><a href="/">Color Picker</a><a href="/color-palette-generator">Palette Generator</a><a href="/image-color-picker">Image Picker</a><a href="/hex-color-picker">HEX Picker</a><a href="/rgb-color-picker">RGB Picker</a><a href="/color-contrast-checker">Contrast Checker</a><a href="/color-wheel">Color Wheel</a><a href="/gradient-generator">Gradient Studio</a><a href="/pastel-color-palette">Pastel Palettes</a><a href="/shades-and-tints">Shades & Tints</a><a href="/about">About</a><a href="/privacy">Privacy</a></nav>
+  </div>
+</footer>
+<script type="module" src="/src/app.js"></script>
+</body>
+</html>

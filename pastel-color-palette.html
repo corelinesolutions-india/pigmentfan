@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pastel Color Palette Generator — 5-Blade | Pigmentfan</title>
+  <meta name="description" content="Generate soft, airy 5-color pastel palettes with high lightness and balanced chroma. Lock favorite pastels, check ink readability, and export CSS, SVG, or PNG." />
+  <meta name="google-site-verification" content="tOJptyvaE9GlFDanRX7YAf15_Y9Ti-y9KfUM5iKymT0" />
+  <link rel="canonical" href="https://pigmentfan.vercel.app/pastel-color-palette" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Pigmentfan" />
+  <meta property="og:title" content="Pastel Color Palette Generator — 5-Blade | Pigmentfan" />
+  <meta property="og:description" content="Generate soft, airy 5-color pastel palettes with high lightness and balanced chroma. Lock favorite pastels, check ink readability, and export CSS, SVG, or PNG." />
+  <meta property="og:url" content="https://pigmentfan.vercel.app/pastel-color-palette" />
+  <meta property="og:image" content="https://pigmentfan.vercel.app/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pastel Color Palette Generator — 5-Blade | Pigmentfan" />
+  <meta name="twitter:description" content="Generate soft, airy 5-color pastel palettes with high lightness and balanced chroma. Lock favorite pastels, check ink readability, and export CSS, SVG, or PNG." />
+  <meta name="twitter:image" content="https://pigmentfan.vercel.app/og.jpg" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#171717" />
+  <link rel="preload" href="/fonts/syne-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Pastel Color Palette Generator","url":"https://pigmentfan.vercel.app/pastel-color-palette","applicationCategory":"DesignApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Generate soft, airy 5-color pastel palettes with high lightness and balanced chroma. Lock favorite pastels, check ink readability, and export CSS, SVG, or PNG."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pigmentfan.vercel.app/"},{"@type":"ListItem","position":2,"name":"Pastel Color Palette Generator","item":"https://pigmentfan.vercel.app/pastel-color-palette"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does white text fail contrast on pastel backgrounds?","acceptedAnswer":{"@type":"Answer","text":"Pastel fills have high relative luminance (often 0.65–0.85), leaving too little luminance difference against pure white (#FFFFFF). Pairing pastels with deep charcoal (#171717) easily passes WCAG AAA."}},{"@type":"Question","name":"Can I mix one deep anchor color into a pastel palette?","acceptedAnswer":{"@type":"Answer","text":"Yes. Click blade 01, darken it on the 2D saturation-brightness canvas, click Lock, and roll again to generate fresh pastels around your dark anchor."}},{"@type":"Question","name":"Can I download a printable swatch sheet of my pastel palette?","acceptedAnswer":{"@type":"Answer","text":"Yes. Click Download PNG for a crisp 1200×630 specimen card or Download SVG for an editable vector strip."}},{"@type":"Question","name":"Are pastel palettes good for presentation slides and branding?","acceptedAnswer":{"@type":"Answer","text":"Yes. Soft pastel surfaces reduce eye strain on large screens while letting dark typography and photography take focus."}}]}</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
+  <rect width="64" height="64" rx="14" fill="#EFECE6"/>
+  <rect x="8" y="28" width="44" height="22" rx="6" fill="#264653" transform="rotate(-24 18 46)"/>
+  <rect x="10" y="28" width="44" height="22" rx="6" fill="#2A9D8F" transform="rotate(-10 18 46)"/>
+  <rect x="12" y="28" width="44" height="22" rx="6" fill="#E9C46A" transform="rotate(4 18 46)"/>
+  <rect x="12" y="30" width="44" height="22" rx="6" fill="#E76F51" transform="rotate(18 18 46)"/>
+  <circle cx="19" cy="45" r="7" fill="#9E6B24" stroke="#171717" stroke-width="2"/>
+  <circle cx="19" cy="45" r="2.5" fill="#EFECE6"/>
+</svg><span>Pigmentfan</span></a>
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary" data-open="false"><a class="nav-link" href="/">Picker</a><a class="nav-link" href="/color-palette-generator">Palette</a><a class="nav-link" href="/image-color-picker">Image</a><a class="nav-link" href="/color-contrast-checker">Contrast</a><a class="nav-link" href="/color-wheel">Wheel</a><a class="nav-link" href="/gradient-generator">Gradient</a></nav>
+  </div>
+</header>
+<main id="main-content" class="site-main">
+  <div class="wrap">
+    <div class="hero-head">
+      <h1>Pastel Color Palette Generator</h1>
+      <p class="hero-sub">Roll soft, airy 5-blade pastel harmonies tuned for 80%–88% lightness, verify dark-ink WCAG legibility, and export CSS, Tailwind, SVG, or PNG.</p>
+    </div>
+
+    <div id="notice-bar" class="notice-bar" role="status" aria-live="polite" hidden></div>
+
+    <div id="studio-root" class="studio-grid" data-page-mode="pastel" data-default-harmony="pastel" data-default-format="HEX" data-default-colors="#F7D6E0,#F2E2BA,#D4EFE0,#CBE4F9,#E3D7F7">
+      <div class="studio-left">
+        <div class="panel">
+          <div class="action-row">
+            <button id="btn-roll" class="btn btn-primary" type="button">Roll palette</button>
+            <button id="btn-copy-css" class="btn" type="button">Copy CSS</button>
+            <button id="btn-download-png" class="btn" type="button">Download PNG</button>
+            <button id="btn-share" class="btn" type="button">Share palette</button>
+          </div>
+          <div id="harmony-row" class="chip-row" aria-label="Harmony mode"></div>
+
+          <div class="picker-stage">
+            <div id="sl-canvas-wrap" class="sl-canvas-wrap" role="slider" tabindex="0" aria-label="Saturation and brightness picker" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+              <canvas id="sl-canvas" class="sl-canvas" width="380" height="196"></canvas>
+              <span id="picker-reticle" class="picker-reticle"></span>
+            </div>
+            <div id="hue-rail-wrap" class="hue-rail-wrap" role="slider" tabindex="0" aria-label="Hue spectrum rail" aria-valuemin="0" aria-valuemax="359" aria-valuenow="180">
+              <canvas id="hue-canvas" class="hue-canvas" width="380" height="36"></canvas>
+              <span id="hue-thumb" class="hue-thumb"></span>
+            </div>
+          </div>
+
+          <div id="format-row" class="chip-row" aria-label="Specimen format"></div>
+
+          <div class="specimen-input-row">
+            <span id="swatch-dot-preview" class="swatch-dot-preview" aria-hidden="true"></span>
+            <label class="sr-only" for="specimen-input">Active swatch color value</label>
+            <input id="specimen-input" class="specimen-input" type="text" autocomplete="off" spellcheck="false" />
+          </div>
+
+          <div id="readout-grid" class="readout-grid" aria-live="polite"></div>
+        </div>
+        
+      </div>
+
+      <div class="studio-right">
+        <section class="fan-deck-shell" aria-label="5-Blade Riveted Swatch Fan Deck">
+          <div class="fan-deck-bar">
+            <div class="fan-rivet-brand">
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+  <circle cx="12" cy="12" r="10" fill="#9E6B24" stroke="#6E4812" stroke-width="2"/>
+  <circle cx="12" cy="12" r="3.5" fill="#EFECE6"/>
+</svg>
+              <div>
+                <h2 class="panel-title">5-Blade Swatch Fan Deck</h2>
+                <div id="fan-mode-label" class="panel-meta">Analogous · 5 blades</div>
+              </div>
+            </div>
+            <div class="panel-meta">Press Space to roll unlocked</div>
+          </div>
+          <div id="fan-deck-grid" class="fan-deck-grid"></div>
+        </section>
+
+        <section class="panel" aria-label="Live WCAG 2.1 Contrast Strip">
+          <div class="panel-head">
+            <h2 class="panel-title">Live WCAG 2.1 Contrast</h2>
+            <span class="panel-meta"><span id="contrast-fg-label">FG</span> on <span id="contrast-bg-label">BG</span></span>
+          </div>
+          <div class="contrast-strip">
+            <div id="contrast-preview" class="contrast-preview">
+              <p class="contrast-sample-lg">Aa Studio Specimen</p>
+              <p class="contrast-sample-sm">Normal 16px body copy legibility check against surface.</p>
+            </div>
+            <button id="btn-swap-contrast" class="btn" type="button">Swap FG / BG</button>
+          </div>
+          <div class="contrast-metrics">
+            <span id="contrast-ratio" class="ratio-pill">12.00:1</span>
+            <div id="contrast-badges" class="chip-row"></div>
+          </div>
+        </section>
+
+        <section class="panel" aria-label="Export and Save Swatch Deck">
+          <div class="panel-head">
+            <h2 class="panel-title">Export &amp; Local Swatch Tray</h2>
+            <span class="panel-meta">100% browser-side · zero uploads</span>
+          </div>
+          <div class="action-row">
+            <button id="btn-copy-tailwind" class="btn" type="button">Copy Tailwind</button>
+            <button id="btn-download-svg" class="btn" type="button">Download SVG</button>
+            <button id="btn-save" class="btn btn-brass" type="button">Save palette</button>
+          </div>
+          <div id="tray-list" class="tray-list" aria-live="polite"></div>
+        </section>
+      </div>
+    </div>
+
+    <section class="read-section">
+      <h2>What defines a balanced pastel color palette</h2>
+      <p>Pastel colors pair high lightness (typically 78%–90% in HSL) with moderate saturation (40%–65%) so surfaces feel calm and sunlit without washing out into plain white. Pigmentfan's Pastel harmony mode spaces five soft pigments around the hue wheel while showing exact dark-ink WCAG contrast badges so headings and buttons remain crisp and accessible.</p>
+      <div class="table-wrap">
+        <table class="ref-table">
+          <thead><tr><th>Pastel Parameter</th><th>Typical Range</th><th>Design Role</th></tr></thead>
+          <tbody><tr><td>Lightness (HSL L)</td><td>78% – 90%</td><td>Soft, airy surface feel</td></tr><tr><td>Saturation (HSL S)</td><td>40% – 65%</td><td>Clear hue identity without neon glare</td></tr><tr><td>Recommended Ink</td><td><code>#171717</code> charcoal</td><td>Delivers 12:1+ AAA contrast on pastels</td></tr></tbody>
+        </table>
+      </div>
+      <h3>Frequently asked questions</h3>
+      <div class="faq-list"><article class="faq-item"><h3>Why does white text fail contrast on pastel backgrounds?</h3><p>Pastel fills have high relative luminance (often 0.65–0.85), leaving too little luminance difference against pure white (#FFFFFF). Pairing pastels with deep charcoal (#171717) easily passes WCAG AAA.</p></article><article class="faq-item"><h3>Can I mix one deep anchor color into a pastel palette?</h3><p>Yes. Click blade 01, darken it on the 2D saturation-brightness canvas, click Lock, and roll again to generate fresh pastels around your dark anchor.</p></article><article class="faq-item"><h3>Can I download a printable swatch sheet of my pastel palette?</h3><p>Yes. Click Download PNG for a crisp 1200×630 specimen card or Download SVG for an editable vector strip.</p></article><article class="faq-item"><h3>Are pastel palettes good for presentation slides and branding?</h3><p>Yes. Soft pastel surfaces reduce eye strain on large screens while letting dark typography and photography take focus.</p></article></div>
+      <h3>Explore related color tools</h3>
+      <div class="related-row"><a class="btn" href="/color-palette-generator">All Harmony Modes</a><a class="btn" href="/shades-and-tints">Shades &amp; Tints Ramp</a><a class="btn" href="/color-contrast-checker">WCAG Contrast Checker</a><a class="btn" href="/gradient-generator">Pastel CSS Gradients</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><strong>Pigmentfan</strong> — 100% browser-side color studio. Zero uploads, zero sign-up.</div>
+    <nav class="footer-links" aria-label="Footer"><a href="/">Color Picker</a><a href="/color-palette-generator">Palette Generator</a><a href="/image-color-picker">Image Picker</a><a href="/hex-color-picker">HEX Picker</a><a href="/rgb-color-picker">RGB Picker</a><a href="/color-contrast-checker">Contrast Checker</a><a href="/color-wheel">Color Wheel</a><a href="/gradient-generator">Gradient Studio</a><a href="/pastel-color-palette">Pastel Palettes</a><a href="/shades-and-tints">Shades & Tints</a><a href="/about">About</a><a href="/privacy">Privacy</a></nav>
+  </div>
+</footer>
+<script type="module" src="/src/app.js"></script>
+</body>
+</html>

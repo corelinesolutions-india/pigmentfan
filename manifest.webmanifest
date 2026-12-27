@@ -1,0 +1,13 @@
+{
+  "name": "Pigmentfan — Color Picker & 5-Blade Swatch Fan Studio",
+  "short_name": "Pigmentfan",
+  "description": "Free 100% browser-side color picker, 5-blade swatch fan deck, local image color extractor, WCAG 2.1 contrast checker, and CSS/Tailwind/SVG/PNG exporter.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EFECE6",
+  "theme_color": "#171717",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

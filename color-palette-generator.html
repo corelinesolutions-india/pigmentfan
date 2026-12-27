@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Color Palette Generator — 5-Blade Fan | Pigmentfan</title>
+  <meta name="description" content="Generate harmonious 5-color palettes with one tap or Spacebar. Lock favorite blades, switch Analogous, Triadic, Complementary, or Earthy modes, and export CSS, SVG, or PNG." />
+  <meta name="google-site-verification" content="tOJptyvaE9GlFDanRX7YAf15_Y9Ti-y9KfUM5iKymT0" />
+  <link rel="canonical" href="https://pigmentfan.vercel.app/color-palette-generator" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Pigmentfan" />
+  <meta property="og:title" content="Color Palette Generator — 5-Blade Fan | Pigmentfan" />
+  <meta property="og:description" content="Generate harmonious 5-color palettes with one tap or Spacebar. Lock favorite blades, switch Analogous, Triadic, Complementary, or Earthy modes, and export CSS, SVG, or PNG." />
+  <meta property="og:url" content="https://pigmentfan.vercel.app/color-palette-generator" />
+  <meta property="og:image" content="https://pigmentfan.vercel.app/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Color Palette Generator — 5-Blade Fan | Pigmentfan" />
+  <meta name="twitter:description" content="Generate harmonious 5-color palettes with one tap or Spacebar. Lock favorite blades, switch Analogous, Triadic, Complementary, or Earthy modes, and export CSS, SVG, or PNG." />
+  <meta name="twitter:image" content="https://pigmentfan.vercel.app/og.jpg" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#171717" />
+  <link rel="preload" href="/fonts/syne-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Color Palette Generator","url":"https://pigmentfan.vercel.app/color-palette-generator","applicationCategory":"DesignApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Generate harmonious 5-color palettes with one tap or Spacebar. Lock favorite blades, switch Analogous, Triadic, Complementary, or Earthy modes, and export CSS, SVG, or PNG."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pigmentfan.vercel.app/"},{"@type":"ListItem","position":2,"name":"Color Palette Generator","item":"https://pigmentfan.vercel.app/color-palette-generator"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the fastest way to generate new palettes?","acceptedAnswer":{"@type":"Answer","text":"Press the Spacebar anywhere outside a text field, or tap Roll palette. Every unlocked blade updates instantly while your locked anchor colors stay frozen."}},{"@type":"Question","name":"Can I export my palette directly to Tailwind CSS v4?","acceptedAnswer":{"@type":"Answer","text":"Yes. Click Copy Tailwind in the export strip to copy a ready-to-paste @theme block with --color-swatch-1 through --color-swatch-5 custom properties."}},{"@type":"Question","name":"How do I save palettes to revisit later?","acceptedAnswer":{"@type":"Answer","text":"Click Save palette to store the active 5-blade deck in your browser's local Swatch Tray. Nothing is written to storage until you explicitly save."}},{"@type":"Question","name":"Can I edit the SVG export in Figma or Illustrator?","acceptedAnswer":{"@type":"Answer","text":"Yes. Download SVG outputs a clean 1000×320 vector swatch strip with editable rectangles and specimen labels that drop straight into Figma, Illustrator, or Sketch."}}]}</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
+  <rect width="64" height="64" rx="14" fill="#EFECE6"/>
+  <rect x="8" y="28" width="44" height="22" rx="6" fill="#264653" transform="rotate(-24 18 46)"/>
+  <rect x="10" y="28" width="44" height="22" rx="6" fill="#2A9D8F" transform="rotate(-10 18 46)"/>
+  <rect x="12" y="28" width="44" height="22" rx="6" fill="#E9C46A" transform="rotate(4 18 46)"/>
+  <rect x="12" y="30" width="44" height="22" rx="6" fill="#E76F51" transform="rotate(18 18 46)"/>
+  <circle cx="19" cy="45" r="7" fill="#9E6B24" stroke="#171717" stroke-width="2"/>
+  <circle cx="19" cy="45" r="2.5" fill="#EFECE6"/>
+</svg><span>Pigmentfan</span></a>
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary" data-open="false"><a class="nav-link" href="/">Picker</a><a class="nav-link" href="/color-palette-generator" aria-current="page">Palette</a><a class="nav-link" href="/image-color-picker">Image</a><a class="nav-link" href="/color-contrast-checker">Contrast</a><a class="nav-link" href="/color-wheel">Wheel</a><a class="nav-link" href="/gradient-generator">Gradient</a></nav>
+  </div>
+</header>
+<main id="main-content" class="site-main">
+  <div class="wrap">
+    <div class="hero-head">
+      <h1>Color Palette Generator</h1>
+      <p class="hero-sub">Press Spacebar or tap Roll palette to generate balanced 5-blade harmonies, pin keepers with Lock, and export ready-to-use CSS or Tailwind tokens.</p>
+    </div>
+
+    <div id="notice-bar" class="notice-bar" role="status" aria-live="polite" hidden></div>
+
+    <div id="studio-root" class="studio-grid" data-page-mode="palette" data-default-harmony="triadic" data-default-format="HEX" data-default-colors="#1D3557,#457B9D,#A8DADC,#F4A261,#E63946">
+      <div class="studio-left">
+        <div class="panel">
+          <div class="action-row">
+            <button id="btn-roll" class="btn btn-primary" type="button">Roll palette</button>
+            <button id="btn-copy-css" class="btn" type="button">Copy CSS</button>
+            <button id="btn-download-png" class="btn" type="button">Download PNG</button>
+            <button id="btn-share" class="btn" type="button">Share palette</button>
+          </div>
+          <div id="harmony-row" class="chip-row" aria-label="Harmony mode"></div>
+
+          <div class="picker-stage">
+            <div id="sl-canvas-wrap" class="sl-canvas-wrap" role="slider" tabindex="0" aria-label="Saturation and brightness picker" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+              <canvas id="sl-canvas" class="sl-canvas" width="380" height="196"></canvas>
+              <span id="picker-reticle" class="picker-reticle"></span>
+            </div>
+            <div id="hue-rail-wrap" class="hue-rail-wrap" role="slider" tabindex="0" aria-label="Hue spectrum rail" aria-valuemin="0" aria-valuemax="359" aria-valuenow="180">
+              <canvas id="hue-canvas" class="hue-canvas" width="380" height="36"></canvas>
+              <span id="hue-thumb" class="hue-thumb"></span>
+            </div>
+          </div>
+
+          <div id="format-row" class="chip-row" aria-label="Specimen format"></div>
+
+          <div class="specimen-input-row">
+            <span id="swatch-dot-preview" class="swatch-dot-preview" aria-hidden="true"></span>
+            <label class="sr-only" for="specimen-input">Active swatch color value</label>
+            <input id="specimen-input" class="specimen-input" type="text" autocomplete="off" spellcheck="false" />
+          </div>
+
+          <div id="readout-grid" class="readout-grid" aria-live="polite"></div>
+        </div>
+        
+      </div>
+
+      <div class="studio-right">
+        <section class="fan-deck-shell" aria-label="5-Blade Riveted Swatch Fan Deck">
+          <div class="fan-deck-bar">
+            <div class="fan-rivet-brand">
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+  <circle cx="12" cy="12" r="10" fill="#9E6B24" stroke="#6E4812" stroke-width="2"/>
+  <circle cx="12" cy="12" r="3.5" fill="#EFECE6"/>
+</svg>
+              <div>
+                <h2 class="panel-title">5-Blade Swatch Fan Deck</h2>
+                <div id="fan-mode-label" class="panel-meta">Analogous · 5 blades</div>
+              </div>
+            </div>
+            <div class="panel-meta">Press Space to roll unlocked</div>
+          </div>
+          <div id="fan-deck-grid" class="fan-deck-grid"></div>
+        </section>
+
+        <section class="panel" aria-label="Live WCAG 2.1 Contrast Strip">
+          <div class="panel-head">
+            <h2 class="panel-title">Live WCAG 2.1 Contrast</h2>
+            <span class="panel-meta"><span id="contrast-fg-label">FG</span> on <span id="contrast-bg-label">BG</span></span>
+          </div>
+          <div class="contrast-strip">
+            <div id="contrast-preview" class="contrast-preview">
+              <p class="contrast-sample-lg">Aa Studio Specimen</p>
+              <p class="contrast-sample-sm">Normal 16px body copy legibility check against surface.</p>
+            </div>
+            <button id="btn-swap-contrast" class="btn" type="button">Swap FG / BG</button>
+          </div>
+          <div class="contrast-metrics">
+            <span id="contrast-ratio" class="ratio-pill">12.00:1</span>
+            <div id="contrast-badges" class="chip-row"></div>
+          </div>
+        </section>
+
+        <section class="panel" aria-label="Export and Save Swatch Deck">
+          <div class="panel-head">
+            <h2 class="panel-title">Export &amp; Local Swatch Tray</h2>
+            <span class="panel-meta">100% browser-side · zero uploads</span>
+          </div>
+          <div class="action-row">
+            <button id="btn-copy-tailwind" class="btn" type="button">Copy Tailwind</button>
+            <button id="btn-download-svg" class="btn" type="button">Download SVG</button>
+            <button id="btn-save" class="btn btn-brass" type="button">Save palette</button>
+          </div>
+          <div id="tray-list" class="tray-list" aria-live="polite"></div>
+        </section>
+      </div>
+    </div>
+
+    <section class="read-section">
+      <h2>How 5-blade color harmony generation works</h2>
+      <p>A color palette generator builds coordinated five-swatch systems by spacing hues mathematically around a 360° wheel while balancing lightness from dark anchor inks to light background surfaces. Pigmentfan supports seven harmony modes—Analogous, Complementary, Triadic, Split, Monochrome, Earthy, and Pastel—while respecting any blades you lock so you can iterate without losing your brand anchor color.</p>
+      <div class="table-wrap">
+        <table class="ref-table">
+          <thead><tr><th>Harmony Mode</th><th>Hue Geometry</th><th>Best For</th></tr></thead>
+          <tbody><tr><td>Analogous</td><td>±16° to ±36° neighbors</td><td>Calm editorial sites and cohesive UI themes</td></tr><tr><td>Complementary</td><td>180° opposite pair + neutrals</td><td>High-energy CTAs and clear focal hierarchy</td></tr><tr><td>Triadic</td><td>120° equilateral triad</td><td>Playful illustrations, charts, and data categories</td></tr><tr><td>Split</td><td>150° & 210° split opposites</td><td>Balanced contrast softer than direct complements</td></tr><tr><td>Monochrome</td><td>Single hue across 16%–86% lightness</td><td>Minimalist SaaS dashboards and typographic systems</td></tr></tbody>
+        </table>
+      </div>
+      <h3>Frequently asked questions</h3>
+      <div class="faq-list"><article class="faq-item"><h3>What is the fastest way to generate new palettes?</h3><p>Press the Spacebar anywhere outside a text field, or tap Roll palette. Every unlocked blade updates instantly while your locked anchor colors stay frozen.</p></article><article class="faq-item"><h3>Can I export my palette directly to Tailwind CSS v4?</h3><p>Yes. Click Copy Tailwind in the export strip to copy a ready-to-paste @theme block with --color-swatch-1 through --color-swatch-5 custom properties.</p></article><article class="faq-item"><h3>How do I save palettes to revisit later?</h3><p>Click Save palette to store the active 5-blade deck in your browser's local Swatch Tray. Nothing is written to storage until you explicitly save.</p></article><article class="faq-item"><h3>Can I edit the SVG export in Figma or Illustrator?</h3><p>Yes. Download SVG outputs a clean 1000×320 vector swatch strip with editable rectangles and specimen labels that drop straight into Figma, Illustrator, or Sketch.</p></article></div>
+      <h3>Explore related color tools</h3>
+      <div class="related-row"><a class="btn" href="/pastel-color-palette">Pastel Palette Generator</a><a class="btn" href="/color-wheel">Interactive Color Wheel</a><a class="btn" href="/image-color-picker">Extract From Photo</a><a class="btn" href="/gradient-generator">CSS Gradient Studio</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><strong>Pigmentfan</strong> — 100% browser-side color studio. Zero uploads, zero sign-up.</div>
+    <nav class="footer-links" aria-label="Footer"><a href="/">Color Picker</a><a href="/color-palette-generator">Palette Generator</a><a href="/image-color-picker">Image Picker</a><a href="/hex-color-picker">HEX Picker</a><a href="/rgb-color-picker">RGB Picker</a><a href="/color-contrast-checker">Contrast Checker</a><a href="/color-wheel">Color Wheel</a><a href="/gradient-generator">Gradient Studio</a><a href="/pastel-color-palette">Pastel Palettes</a><a href="/shades-and-tints">Shades & Tints</a><a href="/about">About</a><a href="/privacy">Privacy</a></nav>
+  </div>
+</footer>
+<script type="module" src="/src/app.js"></script>
+</body>
+</html>

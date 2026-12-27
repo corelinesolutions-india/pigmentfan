@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Color Wheel &amp; Harmony Finder | Pigmentfan</title>
+  <meta name="description" content="Spin an interactive 360° color wheel to build Analogous, Complementary, Triadic, and Split-Complementary 5-swatch palettes with live HEX, RGB, HSL, and OKLCH." />
+  <meta name="google-site-verification" content="tOJptyvaE9GlFDanRX7YAf15_Y9Ti-y9KfUM5iKymT0" />
+  <link rel="canonical" href="https://pigmentfan.vercel.app/color-wheel" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Pigmentfan" />
+  <meta property="og:title" content="Interactive Color Wheel &amp; Harmony Finder | Pigmentfan" />
+  <meta property="og:description" content="Spin an interactive 360° color wheel to build Analogous, Complementary, Triadic, and Split-Complementary 5-swatch palettes with live HEX, RGB, HSL, and OKLCH." />
+  <meta property="og:url" content="https://pigmentfan.vercel.app/color-wheel" />
+  <meta property="og:image" content="https://pigmentfan.vercel.app/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Interactive Color Wheel &amp; Harmony Finder | Pigmentfan" />
+  <meta name="twitter:description" content="Spin an interactive 360° color wheel to build Analogous, Complementary, Triadic, and Split-Complementary 5-swatch palettes with live HEX, RGB, HSL, and OKLCH." />
+  <meta name="twitter:image" content="https://pigmentfan.vercel.app/og.jpg" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#171717" />
+  <link rel="preload" href="/fonts/syne-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Interactive Color Wheel","url":"https://pigmentfan.vercel.app/color-wheel","applicationCategory":"DesignApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Spin an interactive 360° color wheel to build Analogous, Complementary, Triadic, and Split-Complementary 5-swatch palettes with live HEX, RGB, HSL, and OKLCH."}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pigmentfan.vercel.app/"},{"@type":"ListItem","position":2,"name":"Interactive Color Wheel","item":"https://pigmentfan.vercel.app/color-wheel"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I rotate a harmony on the color wheel?","acceptedAnswer":{"@type":"Answer","text":"Click or drag anywhere around the colored ring. All unlocked blades in the 5-blade swatch fan rotate together to preserve the selected harmony geometry."}},{"@type":"Question","name":"Which harmony mode works best for UI design?","acceptedAnswer":{"@type":"Answer","text":"Analogous or Split-Complementary palettes usually produce the cleanest UI hierarchies because they pair calm surface tones with one clear accent color."}},{"@type":"Question","name":"What do the 5 dots inside the wheel represent?","acceptedAnswer":{"@type":"Answer","text":"Each dot marks the hue angle and saturation radius of one blade on your 5-blade swatch fan, with the active editing blade highlighted by a larger ring."}},{"@type":"Question","name":"Can I lock one hue on the wheel while rotating others?","acceptedAnswer":{"@type":"Answer","text":"Yes. Click Lock on any blade in the fan deck before dragging the wheel so that swatch stays anchored."}}]}</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
+  <rect width="64" height="64" rx="14" fill="#EFECE6"/>
+  <rect x="8" y="28" width="44" height="22" rx="6" fill="#264653" transform="rotate(-24 18 46)"/>
+  <rect x="10" y="28" width="44" height="22" rx="6" fill="#2A9D8F" transform="rotate(-10 18 46)"/>
+  <rect x="12" y="28" width="44" height="22" rx="6" fill="#E9C46A" transform="rotate(4 18 46)"/>
+  <rect x="12" y="30" width="44" height="22" rx="6" fill="#E76F51" transform="rotate(18 18 46)"/>
+  <circle cx="19" cy="45" r="7" fill="#9E6B24" stroke="#171717" stroke-width="2"/>
+  <circle cx="19" cy="45" r="2.5" fill="#EFECE6"/>
+</svg><span>Pigmentfan</span></a>
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary" data-open="false"><a class="nav-link" href="/">Picker</a><a class="nav-link" href="/color-palette-generator">Palette</a><a class="nav-link" href="/image-color-picker">Image</a><a class="nav-link" href="/color-contrast-checker">Contrast</a><a class="nav-link" href="/color-wheel" aria-current="page">Wheel</a><a class="nav-link" href="/gradient-generator">Gradient</a></nav>
+  </div>
+</header>
+<main id="main-content" class="site-main">
+  <div class="wrap">
+    <div class="hero-head">
+      <h1>Interactive Color Wheel</h1>
+      <p class="hero-sub">Click or drag anywhere on the 360° hue ring to rotate your 5-blade harmony live across Analogous, Complementary, Triadic, and Split geometries.</p>
+    </div>
+
+    <div id="notice-bar" class="notice-bar" role="status" aria-live="polite" hidden></div>
+
+    <div id="studio-root" class="studio-grid" data-page-mode="wheel" data-default-harmony="triadic" data-default-format="HSL" data-default-colors="#2B2D42,#8D99AE,#EDF2F4,#EF233C,#D90429">
+      <div class="studio-left">
+        <div class="panel">
+          <div class="action-row">
+            <button id="btn-roll" class="btn btn-primary" type="button">Roll palette</button>
+            <button id="btn-copy-css" class="btn" type="button">Copy CSS</button>
+            <button id="btn-download-png" class="btn" type="button">Download PNG</button>
+            <button id="btn-share" class="btn" type="button">Share palette</button>
+          </div>
+          <div id="harmony-row" class="chip-row" aria-label="Harmony mode"></div>
+
+          <div class="picker-stage">
+            <div id="sl-canvas-wrap" class="sl-canvas-wrap" role="slider" tabindex="0" aria-label="Saturation and brightness picker" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+              <canvas id="sl-canvas" class="sl-canvas" width="380" height="196"></canvas>
+              <span id="picker-reticle" class="picker-reticle"></span>
+            </div>
+            <div id="hue-rail-wrap" class="hue-rail-wrap" role="slider" tabindex="0" aria-label="Hue spectrum rail" aria-valuemin="0" aria-valuemax="359" aria-valuenow="180">
+              <canvas id="hue-canvas" class="hue-canvas" width="380" height="36"></canvas>
+              <span id="hue-thumb" class="hue-thumb"></span>
+            </div>
+          </div>
+
+          <div id="format-row" class="chip-row" aria-label="Specimen format"></div>
+
+          <div class="specimen-input-row">
+            <span id="swatch-dot-preview" class="swatch-dot-preview" aria-hidden="true"></span>
+            <label class="sr-only" for="specimen-input">Active swatch color value</label>
+            <input id="specimen-input" class="specimen-input" type="text" autocomplete="off" spellcheck="false" />
+          </div>
+
+          <div id="readout-grid" class="readout-grid" aria-live="polite"></div>
+        </div>
+        <div class="panel">
+      <div class="panel-head">
+        <h2 class="panel-title">360° Interactive Color Wheel</h2>
+        <span class="panel-meta">Drag ring to rotate harmony</span>
+      </div>
+      <div class="wheel-stage">
+        <canvas id="wheel-canvas" class="wheel-canvas" width="240" height="240" aria-label="Interactive 360 degree hue color wheel"></canvas>
+      </div>
+    </div>
+      </div>
+
+      <div class="studio-right">
+        <section class="fan-deck-shell" aria-label="5-Blade Riveted Swatch Fan Deck">
+          <div class="fan-deck-bar">
+            <div class="fan-rivet-brand">
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+  <circle cx="12" cy="12" r="10" fill="#9E6B24" stroke="#6E4812" stroke-width="2"/>
+  <circle cx="12" cy="12" r="3.5" fill="#EFECE6"/>
+</svg>
+              <div>
+                <h2 class="panel-title">5-Blade Swatch Fan Deck</h2>
+                <div id="fan-mode-label" class="panel-meta">Analogous · 5 blades</div>
+              </div>
+            </div>
+            <div class="panel-meta">Press Space to roll unlocked</div>
+          </div>
+          <div id="fan-deck-grid" class="fan-deck-grid"></div>
+        </section>
+
+        <section class="panel" aria-label="Live WCAG 2.1 Contrast Strip">
+          <div class="panel-head">
+            <h2 class="panel-title">Live WCAG 2.1 Contrast</h2>
+            <span class="panel-meta"><span id="contrast-fg-label">FG</span> on <span id="contrast-bg-label">BG</span></span>
+          </div>
+          <div class="contrast-strip">
+            <div id="contrast-preview" class="contrast-preview">
+              <p class="contrast-sample-lg">Aa Studio Specimen</p>
+              <p class="contrast-sample-sm">Normal 16px body copy legibility check against surface.</p>
+            </div>
+            <button id="btn-swap-contrast" class="btn" type="button">Swap FG / BG</button>
+          </div>
+          <div class="contrast-metrics">
+            <span id="contrast-ratio" class="ratio-pill">12.00:1</span>
+            <div id="contrast-badges" class="chip-row"></div>
+          </div>
+        </section>
+
+        <section class="panel" aria-label="Export and Save Swatch Deck">
+          <div class="panel-head">
+            <h2 class="panel-title">Export &amp; Local Swatch Tray</h2>
+            <span class="panel-meta">100% browser-side · zero uploads</span>
+          </div>
+          <div class="action-row">
+            <button id="btn-copy-tailwind" class="btn" type="button">Copy Tailwind</button>
+            <button id="btn-download-svg" class="btn" type="button">Download SVG</button>
+            <button id="btn-save" class="btn btn-brass" type="button">Save palette</button>
+          </div>
+          <div id="tray-list" class="tray-list" aria-live="polite"></div>
+        </section>
+      </div>
+    </div>
+
+    <section class="read-section">
+      <h2>How an interactive color wheel builds balanced palettes</h2>
+      <p>A digital color wheel arranges all 360 degrees of hue in a continuous circle—from Red (0°) through Green (120°) and Blue (240°) back to Red. By plotting geometric intervals like 180° complements or 120° triads around the ring, Pigmentfan's interactive wheel lets you rotate an entire 5-blade palette with one drag while keeping locked swatches fixed.</p>
+      <div class="table-wrap">
+        <table class="ref-table">
+          <thead><tr><th>Angle on Wheel</th><th>Hue Family</th><th>Direct Complement (+180°)</th></tr></thead>
+          <tbody><tr><td>0°</td><td>Red</td><td>180° Cyan</td></tr><tr><td>60°</td><td>Yellow</td><td>240° Blue</td></tr><tr><td>120°</td><td>Green</td><td>300° Magenta</td></tr><tr><td>210°</td><td>Cobalt Blue</td><td>30° Warm Amber</td></tr></tbody>
+        </table>
+      </div>
+      <h3>Frequently asked questions</h3>
+      <div class="faq-list"><article class="faq-item"><h3>How do I rotate a harmony on the color wheel?</h3><p>Click or drag anywhere around the colored ring. All unlocked blades in the 5-blade swatch fan rotate together to preserve the selected harmony geometry.</p></article><article class="faq-item"><h3>Which harmony mode works best for UI design?</h3><p>Analogous or Split-Complementary palettes usually produce the cleanest UI hierarchies because they pair calm surface tones with one clear accent color.</p></article><article class="faq-item"><h3>What do the 5 dots inside the wheel represent?</h3><p>Each dot marks the hue angle and saturation radius of one blade on your 5-blade swatch fan, with the active editing blade highlighted by a larger ring.</p></article><article class="faq-item"><h3>Can I lock one hue on the wheel while rotating others?</h3><p>Yes. Click Lock on any blade in the fan deck before dragging the wheel so that swatch stays anchored.</p></article></div>
+      <h3>Explore related color tools</h3>
+      <div class="related-row"><a class="btn" href="/color-palette-generator">Palette Generator</a><a class="btn" href="/pastel-color-palette">Pastel Palettes</a><a class="btn" href="/gradient-generator">CSS Gradient Studio</a><a class="btn" href="/">2D Color Picker</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><strong>Pigmentfan</strong> — 100% browser-side color studio. Zero uploads, zero sign-up.</div>
+    <nav class="footer-links" aria-label="Footer"><a href="/">Color Picker</a><a href="/color-palette-generator">Palette Generator</a><a href="/image-color-picker">Image Picker</a><a href="/hex-color-picker">HEX Picker</a><a href="/rgb-color-picker">RGB Picker</a><a href="/color-contrast-checker">Contrast Checker</a><a href="/color-wheel">Color Wheel</a><a href="/gradient-generator">Gradient Studio</a><a href="/pastel-color-palette">Pastel Palettes</a><a href="/shades-and-tints">Shades & Tints</a><a href="/about">About</a><a href="/privacy">Privacy</a></nav>
+  </div>
+</footer>
+<script type="module" src="/src/app.js"></script>
+</body>
+</html>
