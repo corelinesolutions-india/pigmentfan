@@ -81,17 +81,22 @@ function initStudio(rootEl) {
     noticeEl.hidden = false;
   };
 
-  // Parse #s= hash on load (without writing to localStorage)
-  if (window.location.hash && window.location.hash.startsWith("#s=")) {
-    const parsed = decodePaletteHash(window.location.hash);
-    if (parsed.ok) {
-      state.colors = parsed.colors;
-      state.harmony = parsed.mode;
-      showNotice("Loaded shared 5-blade palette from link.", "info");
-    } else if (parsed.error === "damaged") {
-      showNotice("That shared palette link could not be read — left as default.", "warn");
+  // Parse #s= hash on load and hashchange (without writing to localStorage)
+  function applyHashIfPresent(shouldRender = false) {
+    if (window.location.hash && window.location.hash.startsWith("#s=")) {
+      const parsed = decodePaletteHash(window.location.hash);
+      if (parsed.ok) {
+        state.colors = parsed.colors;
+        state.harmony = parsed.mode;
+        showNotice("Loaded shared 5-blade palette from link.", "info");
+        if (shouldRender) renderAll();
+      } else if (parsed.error === "damaged") {
+        showNotice("That shared palette link could not be read — left as default.", "warn");
+      }
     }
   }
+  applyHashIfPresent(false);
+  window.addEventListener("hashchange", () => applyHashIfPresent(true));
 
   // DOM references
   const fanGrid = document.getElementById("fan-deck-grid");

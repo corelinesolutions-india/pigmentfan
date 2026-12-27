@@ -66,7 +66,17 @@
             <button id="btn-share" class="btn" type="button">Share palette</button>
           </div>
           <div id="harmony-row" class="chip-row" aria-label="Harmony mode"></div>
-
+        </div>
+        <div class="panel">
+      <div class="panel-head">
+        <h2 class="panel-title">360° Interactive Color Wheel</h2>
+        <span class="panel-meta">Drag ring to rotate harmony</span>
+      </div>
+      <div class="wheel-stage">
+        <canvas id="wheel-canvas" class="wheel-canvas" width="240" height="240" aria-label="Interactive 360 degree hue color wheel"></canvas>
+      </div>
+    </div>
+        <div class="panel">
           <div class="picker-stage">
             <div id="sl-canvas-wrap" class="sl-canvas-wrap" role="slider" tabindex="0" aria-label="Saturation and brightness picker" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
               <canvas id="sl-canvas" class="sl-canvas" width="380" height="196"></canvas>
@@ -88,15 +98,6 @@
 
           <div id="readout-grid" class="readout-grid" aria-live="polite"></div>
         </div>
-        <div class="panel">
-      <div class="panel-head">
-        <h2 class="panel-title">360° Interactive Color Wheel</h2>
-        <span class="panel-meta">Drag ring to rotate harmony</span>
-      </div>
-      <div class="wheel-stage">
-        <canvas id="wheel-canvas" class="wheel-canvas" width="240" height="240" aria-label="Interactive 360 degree hue color wheel"></canvas>
-      </div>
-    </div>
       </div>
 
       <div class="studio-right">

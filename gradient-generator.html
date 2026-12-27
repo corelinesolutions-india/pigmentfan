@@ -66,7 +66,27 @@
             <button id="btn-share" class="btn" type="button">Share palette</button>
           </div>
           <div id="harmony-row" class="chip-row" aria-label="Harmony mode"></div>
-
+        </div>
+        <div class="panel">
+      <div class="panel-head">
+        <h2 class="panel-title">Live CSS Gradient Stage</h2>
+        <span class="panel-meta">Powered by blades 01 · 03 · 05</span>
+      </div>
+      <div id="gradient-preview-box" class="gradient-preview-box"></div>
+      <div class="chip-row">
+        <button class="btn btn-chip" type="button" data-grad-dir="90deg" aria-pressed="false">90°</button>
+        <button class="btn btn-chip" type="button" data-grad-dir="135deg" aria-pressed="true">135°</button>
+        <button class="btn btn-chip" type="button" data-grad-dir="180deg" aria-pressed="false">180°</button>
+        <button class="btn btn-chip" type="button" data-grad-dir="radial" aria-pressed="false">Radial</button>
+        <button class="btn btn-chip" type="button" data-grad-stops="2" aria-pressed="false">2 stops</button>
+        <button class="btn btn-chip" type="button" data-grad-stops="3" aria-pressed="true">3 stops</button>
+      </div>
+      <div class="action-row">
+        <button id="btn-copy-gradient" class="btn btn-primary" type="button">Copy gradient CSS</button>
+      </div>
+      <pre id="gradient-css-code"></pre>
+    </div>
+        <div class="panel">
           <div class="picker-stage">
             <div id="sl-canvas-wrap" class="sl-canvas-wrap" role="slider" tabindex="0" aria-label="Saturation and brightness picker" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
               <canvas id="sl-canvas" class="sl-canvas" width="380" height="196"></canvas>
@@ -88,25 +108,6 @@
 
           <div id="readout-grid" class="readout-grid" aria-live="polite"></div>
         </div>
-        <div class="panel">
-      <div class="panel-head">
-        <h2 class="panel-title">Live CSS Gradient Stage</h2>
-        <span class="panel-meta">Powered by blades 01 · 03 · 05</span>
-      </div>
-      <div id="gradient-preview-box" class="gradient-preview-box"></div>
-      <div class="chip-row">
-        <button class="btn btn-chip" type="button" data-grad-dir="90deg" aria-pressed="false">90°</button>
-        <button class="btn btn-chip" type="button" data-grad-dir="135deg" aria-pressed="true">135°</button>
-        <button class="btn btn-chip" type="button" data-grad-dir="180deg" aria-pressed="false">180°</button>
-        <button class="btn btn-chip" type="button" data-grad-dir="radial" aria-pressed="false">Radial</button>
-        <button class="btn btn-chip" type="button" data-grad-stops="2" aria-pressed="false">2 stops</button>
-        <button class="btn btn-chip" type="button" data-grad-stops="3" aria-pressed="true">3 stops</button>
-      </div>
-      <div class="action-row">
-        <button id="btn-copy-gradient" class="btn btn-primary" type="button">Copy gradient CSS</button>
-      </div>
-      <pre id="gradient-css-code"></pre>
-    </div>
       </div>
 
       <div class="studio-right">

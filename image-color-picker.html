@@ -66,7 +66,25 @@
             <button id="btn-share" class="btn" type="button">Share palette</button>
           </div>
           <div id="harmony-row" class="chip-row" aria-label="Harmony mode"></div>
-
+        </div>
+        <div class="panel">
+      <div class="panel-head">
+        <h2 class="panel-title">Local Photo &amp; Pixel Loupe</h2>
+        <span class="panel-meta">Zero upload · stays on device</span>
+      </div>
+      <div class="action-row">
+        <label class="btn btn-primary file-btn-wrap" for="photo-file-input">
+          Upload photo
+          <input id="photo-file-input" class="file-input-hidden" type="file" accept="image/*" />
+        </label>
+        <button id="btn-extract-photo" class="btn" type="button">Extract 5 colors</button>
+      </div>
+      <div class="photo-stage">
+        <canvas id="photo-canvas" class="photo-canvas" width="520" height="260" aria-label="Click any pixel to sample its color"></canvas>
+      </div>
+      <div id="photo-pixel-readout" class="panel-meta" aria-live="polite">Click anywhere on the sample artwork or upload a photo to pick exact pixel HEX/RGB.</div>
+    </div>
+        <div class="panel">
           <div class="picker-stage">
             <div id="sl-canvas-wrap" class="sl-canvas-wrap" role="slider" tabindex="0" aria-label="Saturation and brightness picker" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
               <canvas id="sl-canvas" class="sl-canvas" width="380" height="196"></canvas>
@@ -88,23 +106,6 @@
 
           <div id="readout-grid" class="readout-grid" aria-live="polite"></div>
         </div>
-        <div class="panel">
-      <div class="panel-head">
-        <h2 class="panel-title">Local Photo &amp; Pixel Loupe</h2>
-        <span class="panel-meta">Zero upload · stays on device</span>
-      </div>
-      <div class="action-row">
-        <label class="btn btn-primary file-btn-wrap" for="photo-file-input">
-          Upload photo
-          <input id="photo-file-input" class="file-input-hidden" type="file" accept="image/*" />
-        </label>
-        <button id="btn-extract-photo" class="btn" type="button">Extract 5 colors</button>
-      </div>
-      <div class="photo-stage">
-        <canvas id="photo-canvas" class="photo-canvas" width="520" height="260" aria-label="Click any pixel to sample its color"></canvas>
-      </div>
-      <div id="photo-pixel-readout" class="panel-meta" aria-live="polite">Click anywhere on the sample artwork or upload a photo to pick exact pixel HEX/RGB.</div>
-    </div>
       </div>
 
       <div class="studio-right">

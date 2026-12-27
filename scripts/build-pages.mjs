@@ -661,7 +661,9 @@ ${headerHtml(p.route)}
             <button id="btn-share" class="btn" type="button">Share palette</button>
           </div>
           <div id="harmony-row" class="chip-row" aria-label="Harmony mode"></div>
-
+        </div>
+        ${specialPanel}
+        <div class="panel">
           <div class="picker-stage">
             <div id="sl-canvas-wrap" class="sl-canvas-wrap" role="slider" tabindex="0" aria-label="Saturation and brightness picker" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
               <canvas id="sl-canvas" class="sl-canvas" width="380" height="196"></canvas>
@@ -683,7 +685,6 @@ ${headerHtml(p.route)}
 
           <div id="readout-grid" class="readout-grid" aria-live="polite"></div>
         </div>
-        ${specialPanel}
       </div>
 
       <div class="studio-right">
